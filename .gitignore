@@ -1,0 +1,30 @@
+# Secrets & environment
+.env
+.envrc
+*.key
+*.pem
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Working directories & temporary outputs
+work/
+tmp/
+*.log
+.DS_Store
+
+# Large binary baseline caches & outputs
+baselines/cache/*.pt
+baselines/results/
+
+# Regenerated LaTeX/figure outputs (reproducible via paper_repro/)
+paper_repro/tables/
+paper_repro/tables_zh/
+paper_repro/figures/

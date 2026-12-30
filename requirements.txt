@@ -1,0 +1,15 @@
+# Core CellCodex inference, reflection, handbook store, and evaluation
+numpy>=1.24
+scipy>=1.10
+httpx>=0.27
+openai>=1.60
+openai-agents>=0.0.14
+
+# Optional: task-specific neural baselines (uncomment if training baselines)
+# torch>=2.2
+# scikit-learn>=1.3
+
+# Optional: reproducing vector PDF/PNG paper figures
+# playwright>=1.48
+# pypdfium2>=4.30
+# pillow>=10.0

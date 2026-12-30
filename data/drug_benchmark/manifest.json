@@ -1,0 +1,120 @@
+{
+  "train_r1_40": {
+    "n": 40,
+    "unique_targets": 40,
+    "cell_lines": {
+      "A-172": 5,
+      "A498": 5,
+      "BT-474": 5,
+      "HCT15": 5,
+      "HepG2/C3A": 5,
+      "LOX-IMVI": 5,
+      "PANC-1": 5,
+      "SW480": 5
+    },
+    "size_buckets": {
+      "xlarge_201p": 39,
+      "large_61_200": 1
+    },
+    "quadrants": {
+      "train": 40
+    }
+  },
+  "train_r2_40": {
+    "n": 40,
+    "unique_targets": 40,
+    "cell_lines": {
+      "A-172": 5,
+      "A498": 5,
+      "BT-474": 5,
+      "HCT15": 5,
+      "HepG2/C3A": 5,
+      "LOX-IMVI": 5,
+      "PANC-1": 5,
+      "SW480": 5
+    },
+    "size_buckets": {
+      "xlarge_201p": 40
+    },
+    "quadrants": {
+      "train": 40
+    }
+  },
+  "train_r3_40": {
+    "n": 40,
+    "unique_targets": 40,
+    "cell_lines": {
+      "A-172": 8,
+      "A498": 5,
+      "BT-474": 5,
+      "HCT15": 5,
+      "HepG2/C3A": 5,
+      "LOX-IMVI": 5,
+      "PANC-1": 5,
+      "SW480": 2
+    },
+    "size_buckets": {
+      "xlarge_201p": 39,
+      "large_61_200": 1
+    },
+    "quadrants": {
+      "train": 40
+    }
+  },
+  "train_r4_40": {
+    "n": 40,
+    "unique_targets": 40,
+    "cell_lines": {
+      "A-172": 9,
+      "A498": 9,
+      "BT-474": 9,
+      "HCT15": 5,
+      "HepG2/C3A": 2,
+      "LOX-IMVI": 2,
+      "PANC-1": 2,
+      "SW480": 2
+    },
+    "size_buckets": {
+      "xlarge_201p": 40
+    },
+    "quadrants": {
+      "train": 40
+    }
+  },
+  "drug_unseen_200": {
+    "n": 200,
+    "unique_targets": 50,
+    "cell_lines": {
+      "A-172": 25,
+      "A498": 25,
+      "BT-474": 25,
+      "HCT15": 25,
+      "HepG2/C3A": 25,
+      "LOX-IMVI": 25,
+      "PANC-1": 25,
+      "SW480": 25
+    },
+    "size_buckets": {
+      "xlarge_201p": 200
+    },
+    "quadrants": {
+      "id_unseen": 200
+    }
+  },
+  "drug_ood_cl_200": {
+    "n": 200,
+    "unique_targets": 139,
+    "cell_lines": {
+      "A549": 101,
+      "HT-29": 99
+    },
+    "size_buckets": {
+      "xlarge_201p": 198,
+      "large_61_200": 2
+    },
+    "quadrants": {
+      "double_ood": 100,
+      "ood_cl_seen": 100
+    }
+  }
+}
